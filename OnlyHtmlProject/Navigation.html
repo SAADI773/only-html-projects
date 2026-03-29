@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nested Navigation Menu</title>
+</head>
+<body>
+
+    <h1>Nested Navigation Menu</h1>
+    <p>Multi-level navigation using nested HTML lists (pure structure).</p>
+
+    <nav aria-label="Main navigation with nested sections">
+        <ul>
+            <li>
+                <strong> Home</strong>
+                <ul>
+                    <li><a href="#">Dashboard</a></li>
+                    <li><a href="#">Announcements</a></li>
+                    <li><a href="#">Recent Activity</a></li>
+                </ul>
+            </li>
+            <li>
+                <strong> Products</strong>
+                <ul>
+                    <li><a href="#">Electronics</a></li>
+                    <li>
+                        <a href="#">Clothing</a>
+                        <!-- Third-level nesting (deep nested) -->
+                        <ul>
+                            <li><a href="#">Men's Wear</a></li>
+                            <li><a href="#">Women's Wear</a></li>
+                            <li><a href="#">Kids' Wear</a></li>
+                            <li><a href="#">Accessories</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Books & Media</a></li>
+                    <li><a href="#">Home & Garden</a></li>
+                </ul>
+            </li>
+            <li>
+                <strong> Support</strong>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li>
+                        <a href="#">Contact Us</a>
+                        <ul>
+                            <li><a href="#">Email Support</a></li>
+                            <li><a href="#">Live Chat</a></li>
+                            <li><a href="#">Phone Support</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Knowledge Base</a></li>
+                </ul>
+            </li>
+            <li>
+                <strong> About</strong>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                </ul>
+            </li>
+            <li><a href="#"><strong> Blog</strong></a></li>
+        </ul>
+    </nav>
+    
+    <hr>
+    <p>Note: This navigation menu is purely structural and does not include any CSS styling or JavaScript functionality.</p>
+
+</body>
+</html>

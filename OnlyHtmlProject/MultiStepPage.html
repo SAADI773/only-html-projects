@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multi-Step Form</title>
+</head>
+<body>
+
+    <h1>Multi-Step Registration Form</h1>
+    
+    <form action="#" method="post">
+        
+        
+        <fieldset>
+            <legend><strong>Step 1: Personal Information</strong></legend>
+            
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" required><br><br>
+            
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required><br><br>
+            
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone"><br><br>
+            
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob"><br><br>
+            
+            <hr>
+            <em>✓ Step 1 complete → Continue to Step 2 below</em>
+        </fieldset>
+        
+        <br>
+        
+    
+        <fieldset>
+            <legend><strong>Step 2: Address Details</strong></legend>
+            
+            <label for="address">Street Address:</label>
+            <input type="text" id="address" name="address" size="40"><br><br>
+            
+            <label for="city">City:</label>
+            <input type="text" id="city" name="city"><br><br>
+            
+            <label for="state">State / Province:</label>
+            <input type="text" id="state" name="state"><br><br>
+            
+            <label for="zip">Postal Code:</label>
+            <input type="text" id="zip" name="zip"><br><br>
+            
+            <label for="country">Country:</label>
+            <select id="country" name="country">
+                <option>Pakistan</option>
+                <option>Canada</option>
+                <option>United Kingdom</option>
+                <option>Australia</option>
+                <option>Other</option>
+            </select><br><br>
+            
+            <hr>
+            <em>✓ Step 2 complete → Continue to Step 3 below</em>
+        </fieldset>
+        
+        <br>
+        
+        
+        <fieldset>
+            <legend><strong>Step 3: Preferences & Finalize</strong></legend>
+            
+            <label>Preferred Contact Method:</label><br>
+            <input type="radio" name="contact_method" value="email"> Email<br>
+            <input type="radio" name="contact_method" value="phone"> Phone<br>
+            <input type="radio" name="contact_method" value="sms"> SMS<br><br>
+            
+            <label>Interests:</label><br>
+            <input type="checkbox" name="newsletter" value="news"> Subscribe to Newsletter<br>
+            <input type="checkbox" name="updates" value="updates"> Product Updates<br>
+            <input type="checkbox" name="offers" value="offers"> Special Offers<br><br>
+            
+            <label for="comments">Additional Comments:</label><br>
+            <textarea id="comments" name="comments" rows="4" cols="45" placeholder="Tell us anything else..."></textarea><br><br>
+            
+            <hr>
+            <button type="submit"><strong>✔ Complete Registration (Submit All Steps)</strong></button>
+        </fieldset>
+        
+        <p><small>All information is collected in one submission. Steps are grouped visually using fieldsets.</small></p>
+    </form>
+
+</body>
+</html>
